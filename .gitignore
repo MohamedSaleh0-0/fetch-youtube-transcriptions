@@ -1,0 +1,11 @@
+# Ignore everything by default
+*
+
+# Allow directories so Git can search inside them for .py files
+!*/
+
+# Do not ignore the .gitignore file itself
+!.gitignore
+
+# Do not ignore Python source files
+!*.py
